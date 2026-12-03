@@ -1,0 +1,6 @@
+{
+  "name": "Quizora – Smart Online Quiz Platform",
+  "description": "Learn smarter, practice better, and score higher with Quizora — an interactive online quiz platform for Python Programming and Web Development featuring notes-to-quiz generation, structured practice, and performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
